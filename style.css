@@ -1,0 +1,18 @@
+:root { --ink: #2B2340; --ink-2: #5B5272; --plum: #2C1A45; --lava: #FF6A2B; --amber: #FFB534; --teal: #3FD3B0; --cream: #FFF6EC; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.65 ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink); background: var(--cream); }
+header { background: linear-gradient(170deg, #4A2E6E, var(--plum) 70%); color: #fff; padding: 40px 20px 34px; text-align: center; }
+header img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
+header h1 { margin: 14px 0 4px; font-size: 34px; letter-spacing: -.01em; }
+header p { margin: 0; color: #E9DDFB; }
+nav { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
+nav a { color: #fff; text-decoration: none; font-weight: 700; padding: 8px 16px; border-radius: 999px; background: rgba(255, 255, 255, .14); }
+nav a[aria-current] { background: var(--lava); }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+h2 { font-size: 22px; margin: 32px 0 8px; }
+h3 { font-size: 18px; margin: 22px 0 4px; }
+a { color: #C2410C; }
+.card { background: #fff; border-radius: 18px; padding: 18px 22px; box-shadow: 0 2px 0 rgba(43, 35, 64, .06), 0 8px 24px rgba(43, 35, 64, .06); }
+.contact { font-size: 19px; font-weight: 700; }
+.muted { color: var(--ink-2); font-size: 15px; }
+footer { text-align: center; color: var(--ink-2); font-size: 14px; padding: 0 20px 40px; }
